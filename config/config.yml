@@ -1,0 +1,16 @@
+database:
+  host: localhost
+  port: 3306
+  name: sales
+
+models:
+  router_model: llama3
+  sql_model: mistral
+  response_model: mistral
+  local_model: llama3.2:latest 
+
+limits:
+  max_rows: 100
+  query_timeout: 10
+
+
