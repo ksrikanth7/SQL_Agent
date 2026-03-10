@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-community
+langchain-core
+langchain-groq
+ollama
+mysql-connector-python
+pandas
+python-dotenv
+pyyaml
+fastapi
+uvicorn
